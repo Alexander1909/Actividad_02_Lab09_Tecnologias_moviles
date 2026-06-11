@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "393035093577",
+    "project_id": "actividad2-cf676",
+    "storage_bucket": "actividad2-cf676.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:393035093577:android:24cdab8892dc75c8c5d198",
+        "android_client_info": {
+          "package_name": "com.tuusuario.fcmkotlin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAtcXamf7_ISVuyanunzrLYK-AvFPwdNzg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
